@@ -1,0 +1,4 @@
+/* src/styles/Footer.module.css */
+.footer { border-top: 1px solid var(--border); padding: 2rem; text-align: center; }
+.text { font-size: 0.82rem; color: var(--muted); margin-bottom: 4px; }
+.sub { font-size: 0.72rem; color: #3a3a5c; letter-spacing: 0.1em; }

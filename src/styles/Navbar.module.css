@@ -1,0 +1,66 @@
+/* src/styles/Navbar.module.css */
+
+.navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 1.25rem 2rem;
+  border-bottom: 1px solid var(--border);
+  background: rgba(6, 10, 18, 0.85);
+  backdrop-filter: blur(12px);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+.brand {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: var(--gold);
+  letter-spacing: 0.04em;
+  transition: color 0.2s;
+}
+.brand:hover { color: var(--gold-light); }
+
+.navLinks {
+  display: flex;
+  list-style: none;
+  gap: 2rem;
+}
+
+.navLink {
+  font-size: 0.85rem;
+  font-weight: 500;
+  letter-spacing: 0.08em;
+  color: var(--muted);
+  text-transform: uppercase;
+  transition: color 0.2s;
+  position: relative;
+  padding-bottom: 4px;
+}
+
+.navLink::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 0;
+  height: 1px;
+  background: var(--gold);
+  transition: width 0.2s;
+}
+
+.navLink:hover { color: var(--text); }
+.navLink:hover::after { width: 100%; }
+
+.active {
+  color: var(--gold) !important;
+}
+.active::after { width: 100% !important; }
+
+@media (max-width: 600px) {
+  .navbar { padding: 1rem 1.25rem; }
+  .navLinks { gap: 1.25rem; }
+  .navLink { font-size: 0.75rem; }
+}

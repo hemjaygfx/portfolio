@@ -1,0 +1,15 @@
+/* src/styles/ProjectCard.module.css */
+.card { background: linear-gradient(160deg, #1a2340, #0d1220); border: 1px solid var(--border); border-radius: var(--radius); overflow: hidden; display: flex; flex-direction: column; transition: transform .3s, box-shadow .3s; }
+.card:hover { transform: translateY(-5px); box-shadow: 0 20px 48px rgba(0,0,0,.5), 0 0 0 1px rgba(201,168,76,.3); }
+.imageWrap { position: relative; height: 200px; overflow: hidden; background: #0a1020; }
+.imageOverlay { position: absolute; inset: 0; background: linear-gradient(to bottom, transparent 50%, #0d1220 100%); }
+.body { padding: 1.25rem; display: flex; flex-direction: column; flex-grow: 1; }
+.title { font-family: 'Playfair Display', serif; font-size: 1.1rem; font-weight: 700; color: #e8e4dc; margin-bottom: .5rem; }
+.description { font-size: .8rem; color: var(--muted); line-height: 1.7; flex-grow: 1; margin-bottom: 1rem; }
+.techRow { display: flex; flex-wrap: wrap; gap: .4rem; margin-bottom: 1rem; }
+.techTag { background: rgba(201,168,76,.1); border: 1px solid rgba(201,168,76,.22); color: var(--gold-light); font-size: .68rem; padding: 3px 10px; border-radius: 20px; letter-spacing: .06em; }
+.links { display: flex; gap: .6rem; }
+.liveBtn { background: var(--gold); color: #0f0b00; border: none; padding: 8px 18px; border-radius: 8px; font-size: .75rem; font-weight: 700; letter-spacing: .08em; cursor: pointer; transition: background .2s; }
+.liveBtn:hover { background: var(--gold-light); }
+.repoBtn { background: transparent; border: 1px solid var(--border); color: var(--muted); padding: 8px 18px; border-radius: 8px; font-size: .75rem; cursor: pointer; transition: border-color .2s, color .2s; }
+.repoBtn:hover { border-color: var(--gold); color: var(--gold); }
